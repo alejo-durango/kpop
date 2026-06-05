@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Universe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <head>
+        <div class="titulo">
+            <h1>NEW UNIVERSE</h1>
+            <nav>
+                <a href="#historia">Historia</a>
+                <a href="#grupos">Grupo</a>
+            </nav>
+        </div>
+    </head>
+    <main>
+
+        <section class="inicio">
+            <div class="imagenes">
+                <img src="img/concierto1.jpg" alt="Concierto">
+                <img src="img/concierto2.jpg" alt="Fans">
+            </div>
+
+            <div class="cajas">
+
+    <div class="cuadro">
+        <h2>Historia</h2>
+
+        <p>
+            Esta sección tratará principalmente sobre la historia del K-Pop,
+            desde su creación, sus inicios, los artistas pioneros y la evolución
+            que ha tenido a lo largo de los años. También se hablará de las
+            empresas de entretenimiento, los acontecimientos más importantes,
+            la cultura que rodea este género y el impacto global que ha tenido
+            en millones de personas alrededor del mundo.
+        </p>
+    </div>
+
+    <div class="cuadro">
+        <h2>Grupos</h2>
+
+        <p>
+            Aquí se mostrarán las diferentes generaciones del K-Pop, los grupos
+            masculinos y femeninos más destacados, la historia de cada uno,
+            sus integrantes, la empresa a la que pertenecen y el proceso que
+            siguieron para convertirse en idols. También se podrán conocer sus
+            conciertos, premios, colaboraciones y el crecimiento que han tenido
+            hasta alcanzar reconocimiento internacional.
+        </p>
+    </div>
+
+</div>
+        </section>
+
+        <section id="historia" class="contenido">
+            <h2>Historia del K-Pop</h2>
+
+            <p>
+                Esta página está dedicada a la música asiática, especialmente al K-Pop.
+                Aquí conocerás su origen, evolución, impacto mundial, empresas de
+                entretenimiento, artistas y los acontecimientos más importantes que
+                marcaron la historia de este género musical.
+            </p>
+        </section>
+
+        <section id="grupos" class="contenido">
+            <h2>Grupos de K-Pop</h2>
+
+            <p>
+                Se mostrarán las diferentes generaciones del K-Pop, grupos masculinos
+                y femeninos, la historia de sus integrantes, su entrenamiento, debut,
+                conciertos, premios y el camino que los llevó a convertirse en artistas
+                reconocidos a nivel mundial.
+            </p>
+        </section>
+
+    </main>
+      
+
+    <footer>
+        <p>© 2025 New Universe</p>
+    </footer>
+
+</body>
+</html>
+    
+</body>
+<script>
+
+document.querySelector('a[href="#historia"]').addEventListener('click', function(e){
+    e.preventDefault();
+
+    document.getElementById('historia').scrollIntoView({
+        behavior: 'smooth'
+    });
+});
+
+document.querySelector('a[href="#grupos"]').addEventListener('click', function(e){
+    e.preventDefault();
+
+    document.getElementById('grupos').scrollIntoView({
+        behavior: 'smooth'
+    });
+});
+
+</script>
+</html>
